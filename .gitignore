@@ -1,0 +1,46 @@
+# Laravel
+/vendor
+/.env
+/.env.local
+/.env.*.local
+/public/hot
+/public/storage
+/storage/app
+/storage/bootstrap/cache
+/storage/debugbar
+/storage/fonts
+/storage/logs
+/storage/test-results
+/bootstrap/cache
+.env.backup
+.env.production.local
+.phpunit.result.cache
+/.vscode
+/.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Frontend
+/frontend/node_modules
+/frontend/dist
+/frontend/.env.local
+/frontend/.env.*.local
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
